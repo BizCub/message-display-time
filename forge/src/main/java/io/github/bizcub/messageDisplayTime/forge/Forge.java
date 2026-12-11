@@ -1,4 +1,4 @@
-package io.github.bizcub.messageDisplayTime.platform;
+package io.github.bizcub.messageDisplayTime.forge;
 
 import io.github.bizcub.messageDisplayTime.Main;
 import net.minecraftforge.fml.common.Mod;

@@ -1,4 +1,4 @@
-package io.github.bizcub.messageDisplayTime.platform;
+package io.github.bizcub.messageDisplayTime.neoforge;
 
 import io.github.bizcub.messageDisplayTime.Main;
 import net.neoforged.api.distmarker.Dist;

@@ -1,4 +1,4 @@
-package io.github.bizcub.messageDisplayTime.platform;
+package io.github.bizcub.messageDisplayTime.fabric;
 
 import net.fabricmc.api.ClientModInitializer;
 
